@@ -71,6 +71,10 @@ export default function LoginPage() {
                     >
                         {loading ? "Signing In..." : "Sign In"}
                     </button>
+
+                    <p className="text-center text-sm text-gray-500 pt-2">
+                        Don't have an account? <Link href="/signup" className="text-[#1b5e20] font-semibold hover:underline">Sign Up</Link>
+                    </p>
                 </form>
             </div>
         </div>
