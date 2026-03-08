@@ -1,0 +1,8 @@
+node_modules/
+.next/
+__pycache__/
+myenv/
+env/
+.env*
+!.env.example
+.DS_Store

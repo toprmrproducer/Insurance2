@@ -1,0 +1,10 @@
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+restartPolicyType = "always"
+sleepApplication = false
+
+[[services]]
+name = "insurance-agent-worker"

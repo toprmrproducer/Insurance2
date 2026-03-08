@@ -1,0 +1,1 @@
+export default function Page() { return <div className="p-8"><h1 className="text-2xl font-bold">SIP Settings</h1><p className="text-muted-foreground mt-2">Configure Vobiz trunks and LiveKit integration here.</p></div>; }

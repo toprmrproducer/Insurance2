@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+/* 
+  Removed the default dark variant to force light mode 
+*/
+
+@theme {
+  --font-sans: var(--font-inter);
+
+  /* Primary light theme values */
+  --color-background: #F8F9FA;
+  /* Light gray background */
+  --color-foreground: #111827;
+  /* Near black text */
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #111827;
+
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #111827;
+
+  /* Theme Greens based on Donezo Aesthetic */
+  --color-primary: #1b5e20;
+  /* Deep Green used in main cards */
+  --color-primary-foreground: #FFFFFF;
+
+  --color-secondary: #e8f5e9;
+  /* Light green tint for active states */
+  --color-secondary-foreground: #1b5e20;
+
+  --color-muted: #F3F4F6;
+  --color-muted-foreground: #6B7280;
+
+  --color-accent: #F3F4F6;
+  --color-accent-foreground: #111827;
+
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-border: #E5E7EB;
+  --color-input: #E5E7EB;
+  --color-ring: #1b5e20;
+
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
